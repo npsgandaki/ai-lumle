@@ -8,7 +8,7 @@
 <meta property="og:title" content="AI in Physics 2027 · Residential Workshop, Lumle">
 <meta property="og:description" content="Three days, one flagship project, eight group projects. 9–11 January 2027, Lumle, Kaski.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Cg stroke='%2335c2b0' stroke-width='3' fill='none'%3E%3Cpath d='M16 20 32 12 48 20 48 44 32 52 16 44Z'/%3E%3Cpath d='M16 20 32 30 48 20M32 30V52'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='32' cy='30' r='4'/%3E%3Ccircle cx='16' cy='20' r='3'/%3E%3Ccircle cx='48' cy='20' r='3'/%3E%3Ccircle cx='32' cy='52' r='3'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -199,6 +199,7 @@
 
 <footer class="wrap foot">
   <p>Organized by Nepal Physical Society, Gandaki Chapter (NPS-G) · AI in Physics, 9–11 January 2027</p>
+  <p class="credit">Header photo: Annapurna South from Lumle by <a href="https://commons.wikimedia.org/wiki/File:Mount_Annapurna_South_from_Lumle_Nepal-2951.jpg">Bijay Chaurasia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
 </footer>
 
 <script>
@@ -207,7 +208,7 @@ const CONFIG = {
   registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeCus7AwYeza4Mcdwl2QRNCR4cWjwBB6-nxwvXrcIhK1nY2Vw/viewform",          // Google Form link, e.g. "https://forms.gle/..."
   deadline: "30 December 2026",                 // e.g. "5 December 2026"
   fee: "Registration fee (payable only if selected): Student NPR 1,000 · Professional NPR 5,000 · Institutional NPR 7,000",                      // e.g. "Registration fee: NPR 1,000"
-  contact: ""                   // e.g. "Questions: name@example.com · 98XXXXXXXX"
+  contact: "npsgandaki@gmail.com"                   // e.g. "Questions: name@example.com · 98XXXXXXXX"
 };
 /* ----------------------------------------------- */
 const btn = document.getElementById("regbtn");
@@ -217,7 +218,11 @@ if (CONFIG.registrationUrl) {
 } else { btn.classList.add("disabled"); btn.setAttribute("aria-disabled", "true"); }
 if (CONFIG.deadline) document.getElementById("deadline").textContent = "Deadline: " + CONFIG.deadline + ".";
 if (CONFIG.fee) document.getElementById("fee").textContent = CONFIG.fee;
-if (CONFIG.contact) document.getElementById("contact").textContent = CONFIG.contact;
+if (CONFIG.contact) {
+  const c = document.getElementById("contact"), a = document.createElement("a");
+  a.href = "mailto:" + CONFIG.contact; a.textContent = CONFIG.contact;
+  c.append("Contact us: ", a);
+}
 
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 const panels = [...document.querySelectorAll('[role="tabpanel"]')];
