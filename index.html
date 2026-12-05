@@ -5,24 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI in Physics 2027 · NPS Gandaki Chapter</title>
 <meta name="description" content="AI in Physics: a three-day residential workshop on machine learning for physics, 9–11 January 2027, Lumle, Kaski. Organized by Nepal Physical Society, Gandaki Chapter.">
+<meta name="theme-color" content="#0f2a4a">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://npsgandaki.github.io/ai-lumle/">
+<meta property="og:site_name" content="NPS Gandaki Chapter">
+<meta property="og:image" content="https://npsgandaki.github.io/ai-lumle/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI in Physics 2027, a residential workshop at Lumle, Kaski, 9 to 11 January 2027">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="AI in Physics 2027 · Residential Workshop, Lumle">
 <meta property="og:description" content="Three days, one flagship project, eight group projects. 9–11 January 2027, Lumle, Kaski.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Cg stroke='%2335c2b0' stroke-width='3' fill='none'%3E%3Cpath d='M16 20 32 12 48 20 48 44 32 52 16 44Z'/%3E%3Cpath d='M16 20 32 30 48 20M32 30V52'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='32' cy='30' r='4'/%3E%3Ccircle cx='16' cy='20' r='3'/%3E%3Ccircle cx='48' cy='20' r='3'/%3E%3Ccircle cx='32' cy='52' r='3'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="style.css?v=24">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="#top">AI&nbsp;in&nbsp;Physics <span>2027</span></a>
-    <nav aria-label="Sections">
+    <nav id="site-nav" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#schedule">Schedule</a>
       <a href="#projects">Projects</a>
       <a href="#people">People</a>
       <a href="#venue">Venue</a>
+      <a href="#past">Past events</a>
+      <a href="#faq">FAQ</a>
       <a class="btn btn-small" href="#register">Register</a>
+      <a class="btn btn-small btn-outline" href="#donate">Donate</a>
     </nav>
+    <div class="nav-mobile">
+      <a class="btn btn-small" href="#register">Register</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
@@ -51,6 +71,14 @@
     <div class="cta">
       <a class="btn" href="#register">Apply to attend</a>
       <a class="btn btn-ghost" href="#schedule">See the schedule</a>
+    </div>
+    <div class="keydates" aria-label="Key dates">
+      <ol>
+        <li class="done"><span>Applications open</span><b>Now</b></li>
+        <li><span>Application deadline</span><b>30 December 2026</b></li>
+        <li><span>Workshop at Lumle</span><b>9–11 January 2027</b></li>
+      </ol>
+      <p class="countdown" id="countdown" hidden></p>
     </div>
   </div>
 </section>
@@ -136,15 +164,18 @@
 <section id="projects" class="wrap section">
   <h2>Group projects</h2>
   <p class="intro">Participants work in eight groups of three to four. Each group follows the same workflow as the flagship demonstration: data, model, evaluation and interpretation.</p>
+  <ol class="flow" aria-label="Project workflow">
+    <li>Data</li><li>Model</li><li>Evaluation</li><li>Interpretation</li>
+  </ol>
   <ol class="cards">
-    <li><span>01</span>Prediction of methane or hydrogen uptake in MOFs</li>
-    <li><span>02</span>Prediction of material band gaps from chemical composition</li>
-    <li><span>03</span>Detection of exoplanet transits in Kepler light curves</li>
-    <li><span>04</span>Machine learning for atmospheric aerosol studies</li>
-    <li><span>05</span>Machine learning applications in particle physics</li>
-    <li><span>06</span>Machine learning studies of PFAS (per- and polyfluoroalkyl substances)</li>
-    <li><span>07</span>Prediction of rainfall and temperature from weather data</li>
-    <li><span>08</span>Machine learning for drug delivery systems</li>
+    <li><div class="top"><span class="num">01</span><span class="tag">Materials</span></div><h3>Prediction of methane or hydrogen uptake in MOFs</h3></li>
+    <li><div class="top"><span class="num">02</span><span class="tag">Materials</span></div><h3>Prediction of material band gaps from chemical composition</h3></li>
+    <li><div class="top"><span class="num">03</span><span class="tag">Astrophysics</span></div><h3>Detection of exoplanet transits in Kepler light curves</h3></li>
+    <li><div class="top"><span class="num">04</span><span class="tag">Atmosphere</span></div><h3>Machine learning for atmospheric aerosol studies</h3></li>
+    <li><div class="top"><span class="num">05</span><span class="tag">Particle physics</span></div><h3>Machine learning applications in particle physics</h3></li>
+    <li><div class="top"><span class="num">06</span><span class="tag">Environment</span></div><h3>Machine learning studies of PFAS (per- and polyfluoroalkyl substances)</h3></li>
+    <li><div class="top"><span class="num">07</span><span class="tag">Climate</span></div><h3>Prediction of rainfall and temperature from weather data</h3></li>
+    <li><div class="top"><span class="num">08</span><span class="tag">Biomedical</span></div><h3>Machine learning for drug delivery systems</h3></li>
   </ol>
 </section>
 
@@ -152,9 +183,26 @@
   <div class="wrap section">
     <h2>Resource persons</h2>
     <ul class="people">
-      <li><b>Dr. Kapil Adhikari</b>Associate Professor, Prithvi Narayan Campus</li>
-      <li><b>Adarsha Pratap Adhikari</b>MIT in Artificial Intelligence, Gandaki University</li>
-      <li><b>Aabiskar Bhusal</b>Research Associate, Physics Research Initiatives</li>
+      <li>
+        <img class="avatar" src="img/kapil-adhikari.jpg" width="128" height="128" alt="Dr. Kapil Adhikari" loading="lazy">
+        <div class="info"><b>Dr. Kapil Adhikari</b><span class="role">Associate Professor, Prithvi Narayan Campus</span>
+          <a class="li" href="https://www.linkedin.com/in/kapil-adhikari-87681556/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </li>
+      <li>
+        <img class="avatar" src="img/santosh-koirala.jpg" width="240" height="240" alt="Dr. Santosh Koirala" loading="lazy">
+        <div class="info"><b>Dr. Santosh Koirala</b><span class="role">Research Director, Center for Environmental and Sustainable Agricultural Research (CESAR)</span>
+          <a class="li" href="https://www.linkedin.com/in/santoshkoirala/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </li>
+      <li>
+        <img class="avatar" src="img/adarsha-pratap-adhikari.jpg" width="240" height="240" alt="Adarsha Pratap Adhikari" loading="lazy">
+        <div class="info"><b>Adarsha Pratap Adhikari</b><span class="role">MIT in Artificial Intelligence, Gandaki University</span>
+          <a class="li" href="https://www.linkedin.com/in/adarsha-pratap-adhikari/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </li>
+      <li>
+        <img class="avatar" src="img/aabiskar-bhusal.jpg" width="240" height="240" alt="Aabiskar Bhusal" loading="lazy">
+        <div class="info"><b>Aabiskar Bhusal</b><span class="role">Research Associate, Physics Research Initiatives</span>
+          <a class="li" href="https://aabiskar.com.np" target="_blank" rel="noopener">Website ↗</a></div>
+      </li>
     </ul>
 
     <h2 class="mt">Organizing committee</h2>
@@ -185,6 +233,93 @@
   </div>
 </section>
 
+<section id="past" class="band">
+  <div class="wrap section">
+    <h2>Past events</h2>
+    <p class="intro">AI in Physics is the fourth residential workshop organized by NPS Gandaki Chapter.</p>
+    <ol class="timeline">
+      <li class="now">
+        <span class="when">9–11 January 2027</span>
+        <div class="what">
+          <h3>AI in Physics</h3>
+          <p>Machine learning for physics, at Lumle, Kaski. <a href="#register">Applications are open.</a></p>
+        </div>
+      </li>
+      <li>
+        <span class="when">9–11 January 2025</span>
+        <div class="what">
+          <div class="has-cover">
+          <div>
+            <h3>Write Physics Right: A Workshop on Research Writing</h3>
+            <p>Participants learned the fundamentals of academic research and writing, then worked in mentored groups to develop a review article and presented their outlines. The groups kept meeting after the workshop, and their finished articles were peer reviewed and published in a special Lumle Edition of <em>Himalayan Physics</em>, the annual peer-reviewed journal of NPS.</p>
+            <p><a href="https://www.nepjol.info/index.php/HP/issue/view/5036" target="_blank" rel="noopener">Read Himalayan Physics Vol. 13 (2025) on NepJOL ↗</a></p>
+          </div>
+          <a class="cover" href="https://www.nepjol.info/index.php/HP/issue/view/5036" target="_blank" rel="noopener">
+            <img src="img/himalayan-physics-vol13.jpg" width="600" height="848" loading="lazy" alt="Cover of The Himalayan Physics, Volume 13, Lumle Edition, 2025">
+          </a>
+          </div>
+          <a class="event-photo" href="img/past-2025-write-physics-right.jpg" target="_blank" rel="noopener">
+            <img src="img/past-2025-write-physics-right.jpg" width="1200" height="900" loading="lazy" alt="Group photo of participants and resource persons at Write Physics Right, LARC, Lumle, January 2025">
+          </a>
+        </div>
+      </li>
+      <li>
+        <span class="when">12–14 January 2024</span>
+        <div class="what">
+          <h3>Mathematica Winter School: Physics Pedagogy and Research</h3>
+          <p>An introduction to Mathematica, showing how to solve a range of challenging physics problems with the software. Through hands-on sessions, participants practised using it both for teaching physics and in their own research.</p>
+          <a class="event-photo" href="img/past-2024-mathematica.jpg" target="_blank" rel="noopener">
+            <img src="img/past-2024-mathematica.jpg" width="1200" height="900" loading="lazy" alt="Group photo of participants at the Mathematica Winter School, LARC, Lumle, January 2024">
+          </a>
+        </div>
+      </li>
+      <li>
+        <span class="when">23–25 December 2022</span>
+        <div class="what">
+          <h3>School of Physics Pedagogy</h3>
+          <p>Modern curriculum development and teaching strategies for physics educators. Participants explored how to design course content and classroom activities that make physics concepts clearer and more engaging for students.</p>
+          <a class="event-photo" href="img/past-2022-physics-pedagogy.jpg" target="_blank" rel="noopener">
+            <img src="img/past-2022-physics-pedagogy.jpg" width="1200" height="900" loading="lazy" alt="Group photo of participants at the School of Physics Pedagogy, LARC, Lumle, December 2022">
+          </a>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq" class="wrap section faq">
+  <div class="faq-head">
+    <h2>Frequently asked questions</h2>
+    <p class="intro">Practical details about applying and attending. If your question is not answered here, write to us at <a href="mailto:npsgandaki@gmail.com">npsgandaki@gmail.com</a>.</p>
+  </div>
+  <div class="faq-list">
+    <details>
+      <summary>Who can apply?</summary>
+      <p>Undergraduate and postgraduate physics students, and faculty members, from universities across Nepal.</p>
+    </details>
+    <details>
+      <summary>Do I need experience in machine learning or programming?</summary>
+      <p>No prior experience in machine learning is required. Basic programming experience helps but is not required; the workshop starts from setting up Python and Google Colab.</p>
+    </details>
+    <details>
+      <summary>Is there a registration fee?</summary>
+      <p>The fee is payable only if you are selected: Student NPR 1,000, Professional NPR 5,000 and Institutional NPR 7,000. Applying is free.</p>
+    </details>
+    <details>
+      <summary>What is included?</summary>
+      <p>The workshop is residential. Accommodation and meals at Lumle are arranged for all participants for the three days, along with transport to Lumle, which departs at 09:00 on 9 January.</p>
+    </details>
+    <details>
+      <summary>What should I bring?</summary>
+      <p>A laptop and a Google account. All hands-on work runs in Google Colab, so no special software is needed in advance.</p>
+    </details>
+    <details>
+      <summary>How are participants selected?</summary>
+      <p>There are 30 places. Participants are selected on the basis of the application form and CV, considering motivation and academic background, with balanced representation across institutions and genders.</p>
+    </details>
+  </div>
+</section>
+
 <section id="register" class="register">
   <div class="wrap section">
     <h2>Register</h2>
@@ -195,12 +330,64 @@
   </div>
 </section>
 
+<section id="donate" class="donate">
+  <div class="wrap section donate-grid">
+    <div class="donate-text">
+      <h2>Support the workshop</h2>
+      <p>AI in Physics is organized on a non-profit basis by Nepal Physical Society, Gandaki Chapter. Contributions from individuals, alumni and institutions help us cover accommodation, meals, transport and learning materials, keep participant fees affordable, and ensure that the event runs smoothly.</p>
+      <p>If you would like to support the workshop, we would be grateful for your contribution. Please scan the QR code with your mobile banking app, then write to us with your name so that we can acknowledge your support.</p>
+      <a class="btn" href="mailto:npsgandaki@gmail.com?subject=Donation%20for%20AI%20in%20Physics%202027">Email us after donating</a>
+      <p class="muted small">npsgandaki@gmail.com</p>
+    </div>
+    <figure class="qr-card">
+      <img src="img/donate-qr.png" width="900" height="719" loading="lazy" alt="QR code for donations to the AI in Physics workshop, Machhapuchchhre Bank">
+      <figcaption>Scan to donate via mobile banking<br><span>Account holder: Chhabi Kumar Shrestha, Finance, organizing committee</span></figcaption>
+    </figure>
+  </div>
+</section>
+
 </main>
 
-<footer class="wrap foot">
-  <p>Organized by Nepal Physical Society, Gandaki Chapter (NPS-G) · AI in Physics, 9–11 January 2027</p>
-  <p class="credit">Header photo: Annapurna South from Lumle by <a href="https://commons.wikimedia.org/wiki/File:Mount_Annapurna_South_from_Lumle_Nepal-2951.jpg">Bijay Chaurasia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top">AI&nbsp;in&nbsp;Physics <span>2027</span></a>
+      <p>A three-day residential workshop on machine learning for physical sciences, organized by Nepal Physical Society, Gandaki Chapter (NPS-G).</p>
+      <p><a href="mailto:npsgandaki@gmail.com">npsgandaki@gmail.com</a></p>
+    </div>
+    <div>
+      <h4>Workshop</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#projects">Group projects</a></li>
+        <li><a href="#people">People</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Information</h4>
+      <ul>
+        <li><a href="#venue">Venue</a></li>
+        <li><a href="#past">Past events</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#donate">Support the workshop</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Dates</h4>
+      <p>9–11 January 2027<br>Lumle, Kaski, Gandaki Province</p>
+      <a class="btn btn-small" href="#register">Apply now</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>© 2026 Nepal Physical Society, Gandaki Chapter</p>
+    <p class="credit">Header photo: Annapurna South from Lumle by <a href="https://commons.wikimedia.org/wiki/File:Mount_Annapurna_South_from_Lumle_Nepal-2951.jpg">Bijay Chaurasia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+  </div>
 </footer>
+
+<a class="totop" href="#top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
 
 <script>
 /* ---- Edit these when the details are ready ---- */
@@ -239,6 +426,67 @@ tabs.forEach((t, i) => {
   });
 });
 show(0);
+
+// highlight the nav link of the section in view
+const navLinks = [...document.querySelectorAll('.nav nav a:not(.btn)')];
+const spyTargets = [...document.querySelectorAll('section[id]')];
+function spy() {
+  const y = window.scrollY + 120;
+  let current = null;
+  for (const s of spyTargets) if (s.offsetTop <= y) current = s.id;
+  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) current = spyTargets[spyTargets.length - 1].id;
+  navLinks.forEach(a => {
+    const on = a.getAttribute('href') === '#' + current;
+    a.classList.toggle('active', on);
+    if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', spy, { passive: true });
+const toTop = document.querySelector('.totop');
+const toggleTop = () => toTop.classList.toggle('show', window.scrollY > 600);
+window.addEventListener('scroll', toggleTop, { passive: true });
+toggleTop();
+toTop.addEventListener('click', e => {
+  e.preventDefault();
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  history.replaceState(null, '', location.pathname + location.search);
+});
+
+// countdown to the application deadline (end of day, Nepal time)
+const cd = document.getElementById('countdown');
+const deadlineAt = new Date('2026-12-30T23:59:59+05:45');
+const daysLeft = Math.ceil((deadlineAt - new Date()) / 86400000);
+cd.hidden = false;
+if (daysLeft > 1) cd.innerHTML = '<b>' + daysLeft + ' days</b> left to apply';
+else if (daysLeft === 1) cd.innerHTML = '<b>Last day</b> to apply';
+else { cd.textContent = 'Applications are closed'; cd.classList.add('closed'); }
+
+// mobile menu
+const burger = document.querySelector('.burger'), header = document.querySelector('.nav');
+function setMenu(open) {
+  header.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+burger.addEventListener('click', () => setMenu(!header.classList.contains('open')));
+document.querySelectorAll('#site-nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// fade sections in as they scroll into view
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  const items = document.querySelectorAll('main section:not(.hero) h2, .intro, .split > div, .days li, .flow, .cards li, .people li, .committee, .timeline li, .event-photo, .faq-list details, .donate-grid > *, .register .wrap > *');
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  items.forEach(el => {
+    const i = [...el.parentElement.children].indexOf(el);
+    el.style.setProperty('--d', Math.min(i, 5) * 70 + 'ms');
+    el.classList.add('reveal'); io.observe(el);
+  });
+}
+window.addEventListener('resize', spy);
+spy();
 </script>
 </body>
 </html>
