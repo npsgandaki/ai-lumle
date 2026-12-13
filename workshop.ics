@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NPS Gandaki//AI in Physics 2027//EN
+BEGIN:VEVENT
+UID:20270109-ai-lumle@npsgandaki.github.io
+DTSTAMP:20261213T040602Z
+DTSTART:20270109T031500Z
+DTEND:20270111T081500Z
+SUMMARY:AI in Physics 2027 — Gradient Descent into Random Forest
+LOCATION:Lumle\, Kaski\, Nepal
+DESCRIPTION:Residential workshop in Lumle. Contact npsgandaki@gmail.co
+ m for pickup details. https://npsgandaki.github.io/ai-lumle/#schedule
+URL:https://npsgandaki.github.io/ai-lumle/
+END:VEVENT
+END:VCALENDAR
