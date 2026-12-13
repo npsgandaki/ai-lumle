@@ -311,6 +311,19 @@ body:not(.js) .panel { margin-bottom: 36px; }
 .countdown { margin: 0; padding: 8px 16px; border-radius: 999px; font-size: .92rem; color: #fff;
   background: rgba(53,194,176,.16); border: 1px solid rgba(53,194,176,.55); }
 .countdown b { color: var(--teal-2); }
+@media (hover: hover) {
+  .countdown:not(.closed):hover {
+    background-color: #35c2b039;
+    border-color: #93eddf;
+    box-shadow: 0 0 18px #35c2b036;
+  }
+  .countdown:not(.closed):hover b { color: #a1f7e9; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .countdown { transition: transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
+  .countdown b { transition: color .2s ease; }
+  .countdown:not(.closed):hover { transform: translateY(-2px); }
+}
 .countdown.closed { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.3); }
 
 /* faq */
@@ -585,6 +598,17 @@ a, .nav nav a.active, .brand span, .people .li, .tabs button:hover { color:var(-
 }
 .prices { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:800px; margin:24px auto; }
 .prices div { padding:20px; background:#ffffff0d; border:1px solid #ffffff40; border-radius:14px; }
+@media (hover:hover) {
+  .prices div:hover {
+    background-color:#35c2b024;
+    border-color:#93eddf;
+    box-shadow:0 10px 24px #06162845;
+  }
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .prices div { transition:transform .2s ease, background-color .2s ease, border-color .2s ease, box-shadow .2s ease; }
+  .prices div:hover { transform:translateY(-4px); }
+}
 .prices dt { color:#93eddf; font-weight:600; }
 .prices dd { margin:4px 0 0; font:600 1.7rem "Source Serif 4",Georgia,serif; }
 #regbtn { background:#95f0dc; border-color:#95f0dc; padding:14px 28px; }
