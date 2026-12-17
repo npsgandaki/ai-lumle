@@ -651,3 +651,13 @@ a, .nav nav a.active, .brand span, .people .li, .tabs button:hover { color:var(-
   .flow { grid-template-columns:1fr; }
   .flow li::after { display:none; }
 }
+
+/* Advisors */
+.advisors { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 900px; margin-inline: auto; }
+.advisors li { display: flex; align-items: center; gap: 18px; padding: 22px 24px; background: var(--bg); border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: 14px; transition: transform .2s, box-shadow .2s; }
+.advisors li:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(15, 30, 50, .08); }
+.advisors img { flex: none; width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg); box-shadow: 0 0 0 2px var(--teal); }
+.advisors b { display: block; color: var(--ink); font-size: 1.06rem; letter-spacing: -0.01em; }
+.advisors span { display: block; margin-top: 4px; font-size: .9rem; line-height: 1.4; color: var(--muted, inherit); }
+@media (max-width: 700px) { .advisors { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .advisors li { transition: none; } .advisors li:hover { transform: none; } }

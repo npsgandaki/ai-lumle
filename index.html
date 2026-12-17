@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
-<link rel="stylesheet" href="style.css?v=41">
+<link rel="stylesheet" href="style.css?v=43">
 <link rel="canonical" href="https://npsgandaki.github.io/ai-lumle/">
 <link rel="preload" as="image" href="lumle-1080.webp" media="(max-width: 820px)" type="image/webp">
 <link rel="preload" as="image" href="lumle-2100.webp" media="(min-width: 821px)" type="image/webp">
@@ -432,6 +432,12 @@ preference.addEventListener('change', useTheme);
       </li>
     </ul>
 
+    <h2 class="mt">Advisors</h2>
+    <ul class="advisors">
+      <li><img src="img/narayan-prasad-adhikari.jpg?v=5" width="240" height="240" alt="Prof. Dr. Narayan Prasad Adhikari" loading="lazy"><div><b>Prof. Dr. Narayan Prasad Adhikari</b><span>Head, Central Department of Physics, Tribhuvan University</span></div></li>
+      <li><img src="img/gopi-chandra-kaphle.jpg" width="240" height="240" alt="Dr. Gopi Chandra Kaphle" loading="lazy"><div><b>Dr. Gopi Chandra Kaphle</b><span>President, Nepal Physical Society (NPS)</span></div></li>
+    </ul>
+
     <h2 class="mt">Organizing committee</h2>
     <dl class="committee">
       <div>
@@ -738,7 +744,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
 
 // fade sections in as they scroll into view
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-  const items = document.querySelectorAll('main section:not(.hero) h2, .intro, .split > div, .days li, .hl-grid li, .flow, .cards li, .people li, .committee, .timeline li, .event-photo, .faq-list details, .donate-grid > *, .register .wrap > *');
+  const items = document.querySelectorAll('main section:not(.hero) h2, .intro, .split > div, .days li, .hl-grid li, .flow, .cards li, .people li, .advisors li, .committee, .timeline li, .event-photo, .faq-list details, .donate-grid > *, .register .wrap > *');
   const io = new IntersectionObserver(entries => entries.forEach(en => {
     if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
   }), { rootMargin: '0px 0px -8% 0px' });
